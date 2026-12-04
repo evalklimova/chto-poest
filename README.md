@@ -60,7 +60,7 @@ Python — 3.13.18.
 | pandas         | 2.2.3            |
 | requests       | 2.32.4           |
 | beautifulsoup4 | 4.13.5           |
-| pymorphy3      | [УКАЗАТЬ ВЕРСИЮ] |
+| pymorphy3      | 2.0.6            |
 | gradio         | 6.32.0           |
 | gigachat       | 0.2.4            |
 
